@@ -2,6 +2,12 @@
 
 En este proyecto, se ha desarrollado una API para realizar consultas sobre juegos de la plataforma Steam. La API permite a los usuarios obtener información detallada sobre desarrolladores, usuarios, géneros, reseñas y recomendaciones de juegos.
 
+### Entregable, resultado y aplicación
+
+- **Entregable.** Un proceso en Python que prepara los datos de juegos y reseñas, tablas Parquet y una [API en FastAPI](main.py) para consultar el catálogo.
+- **Resultado.** `GET /developer/{desarrollador}` devuelve el número de títulos y el porcentaje gratuito por año para un desarrollador. `GET /recomendacion_juego/{id}` devuelve una lista de juegos similares al título consultado.
+- **Aplicación.** Un estudio independiente que prepara un lanzamiento podría partir de un título de referencia, identificar juegos comparables y revisar el porcentaje de juegos gratuitos en los catálogos de los estudios que le interesan.
+
 ### Archivos del Proyecto
 
 ### Archivo `main.py`
